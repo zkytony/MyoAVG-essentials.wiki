@@ -33,5 +33,6 @@ Note: Documentation of Myo SDK: https://developer.thalmic.com/docs/api_reference
  * > System
    * SubSystem: Choose `Console (/SUBSYSTEM:CONSOLE)`, or other of your wish
 6. Also copy `myo64.dll` or `myo32.dll` to the location where your program will execute. For example, in `Debug/`
+7. Last and very important step: go to Build > Configuration Manager. In the Platform column, select <New...> and choose *x64*.
 
 ### If you get stuck on how to start, use Myo's hello world as a template
