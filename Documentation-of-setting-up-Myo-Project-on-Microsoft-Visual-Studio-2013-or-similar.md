@@ -32,6 +32,8 @@ Note: Documentation of Myo SDK: https://developer.thalmic.com/docs/api_reference
    * Additional Dependencies: Add `myo64.lib` or `myo32.lib` depending on your system
  * > System
    * SubSystem: Choose `Console (/SUBSYSTEM:CONSOLE)`, or other of your wish
+ * **Note:** To have relative path, replace the path/to/MyoProject by **$(SolutionDir)**
+
 6. Also copy `myo64.dll` or `myo32.dll` to the location where your program will execute. For example, in `Debug/`
 7. Last and very important step: go to Build > Configuration Manager. In the Platform column, select <New...> and choose *x64*.
 
